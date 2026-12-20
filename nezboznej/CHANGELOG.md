@@ -84,7 +84,7 @@ Máte první tištěný zpěvník z roku 2025? V části [2025.5 oproti tištěn
 - **Cizinec** – V refrénu upraveno na „každý z nás“ a „na každém nároží“.
 - **Co jsem měl dnes k obědu** – Upraveny čárky u „Představte si“ a znění „koprovou vode dna dala tetka hodná“. A7 v první sloce a H7 v refrénu začínají na „k obědu“. Doplněna mezera po čárce u „se zelím“.
 - **Co z tebe bude** – Upraveny čárky u „já, pane učitel“, „pláž, ne tvou kancelář“ a „Občas se zdá“. V refrénu C začíná na „milovat“ a Dm na „poznat“. U „tak se mě všude“ upravena mezera za akordem.
-- **Darmoděj** – Za „a já jsem náhle věděl“ doplněno „ano“.
+- **Darmoděj** – Za „a já jsem náhle věděl“ doplněno „ano“. Akord E7 začíná na slově „vyhýbá“.
 - **David a Goliáš** – Upraveno na „co zla natropí“ a „jako pštrosi“. Doplněn otazník za „dopadu“ a upraveny čárky ve třetí a páté sloce a v závěru.
 - **Dělání** – V první sloce spojeno „když máš potíže“ a „tak dej“ čárkou.
 - **Džungle ztichla** – Odstraněny čárky za „vlků“, „smečky“ a „začne“.
