@@ -14,7 +14,7 @@ Máte první tištěný zpěvník z roku 2025? V části [2025.5 oproti tištěn
 - **Až vzlétnou ptáci** – Doplnění čárky za „hrával“., Doplnění čárky za „drak“., Doplnění čárky za „líto“., Odstranění čárky mezi přísudkem a podmětem. Upraveny verše „vzpomínka mi zůstává“ a „na dlani sníh dětství tál“ a čárky za „šel“, „chtěl“, „tál“ a „předtím“.
 - **Babička Mary** – Odstranění čárky za slovem „chata“., Doplnění čárky za „zhasne“., Doplnění čárky za „cvakla“. Upraveno na „křepce hřebce“, „Polnice“ a „Stoletou Mary“. Na konci verše s hřebcem se hraje E7.
 - **Barbora píše z tábora** – Vrácena původní čárka za „že“. Doplněna čárka před „Stýve“ a otazník v závěru. „Plávkách“ upraveno na „plavkách“.
-- **Bim Bam** – Doplnění čárky za „Látky“., Doplnění čárky za „šperky“.
+- **Bim Bam** – Doplnění čárky za „Látky“., Doplnění čárky za „šperky“. Na druhé slabice slova „hráli“ se hraje A místo D.
 - **Bodláky ve vlasech** – Odstranění čárky za slovem „baví“., Odstranění čárky za slovem „zprávy“., Doplnění čárky před „že“., Odstranění čárky za slovem „baví“ v závěrečné sloce.
 - **Buchet je spousta** – Odstranění čárky před přirovnáním., Odstranění čárky mezi podmětem a přísudkem., Oddělení oslovení čárkami.
 - **Cesta** – Odstranění čárky před „se prát“., Doplnění čárky za vedlejší větou., Odstranění čárky před podmětem „svodidla“., Odstranění čárky před slučovacím „a“., Odstranění čárky ve spojení „zpívat a hrát“., Odstranění čárky ve spojení „líbat a stát“., Odstranění čárky za „stát“., Odstranění čárky před „a vlastně“. Upraveno na „na lusknutí prstů“.
@@ -26,7 +26,7 @@ Máte první tištěný zpěvník z roku 2025? V části [2025.5 oproti tištěn
 - **Dokud se zpívá ještě se neumřelo** – Doplnění čárky před přístavkem., Doplnění čárky za přístavkem., Doplnění čárky za „zpívá“., Doplnění čárky za „vím“., Doplnění čárky za „zpívá“., Doplnění čárky za „chvílí“., Doplnění čárky za „zpívá“., Oddělení opakovaného „houpe to“., Doplnění čárky za „zpívá“., Oddělení oslovení „Lidi“., Doplnění čárky za „zpívá“.
 - **Dva Havrani** – Odstranění čárky před slučovacím „a“.
 - **Dva roky prázdnin** – Odstranění čárky mezi přísudkem a podmětem., Odstranění čárky před slovem „příletem“. Doplněna čárka za „zítra“.
-- **Elektrický valčík** – Odstranění nadbytečné mezery po čárce.
+- **Elektrický valčík** – Odstranění nadbytečné mezery po čárce. V refrénu na začátku slova „elektrický“ se hraje Hm místo H.
 - **Ezop a brabenec** – Odstranění čárky ve spojení „čemu že“., Doplnění čárky před vedlejší větou s „ať“.
 - **Eště som sa neoženil** – Doplnění čárky mezi větami úvodního verše., Doplnění čárky za posledním „mele“.
 - **Hlídač krav** – Doplnění čárky po „malý“., Doplnění čárky po „vyrosteš“., Doplnění čárky před „to“., Doplnění dvojtečky před vysvětlením., Doplnění čárky před „co vím“., Doplnění čárky po „smutno“., Odstranění čárky za „hlavou“.
@@ -92,7 +92,7 @@ Máte první tištěný zpěvník z roku 2025? V části [2025.5 oproti tištěn
 - **Hallelujah** – Ve druhé sloce změněno „in the moonlight“ na „and the moonlight“.
 - **Hey Jude** – V obou mezizpěvech změněno „shoulders“ na „shoulder“. V poslední sloce je „then you begin“.
 - **Holubí dům** – V refrénu je „stáj roubenou“ a „chtěl pro ni žít“.
-- **Hráz** – Ve druhé sloce je „a pak je tu den“.
+- **Hráz** – Ve druhé sloce je „a pak je tu den“. V první sloce se hraje G6 místo Em7 na slově „stůl“ a místo Em ve spojení „s ránem“.
 - **Jdem zpátky do lesů** – Ve třetí sloce upraveno na „máváš na mě korunou“ a doplněno „a“ před „jestli“.
 - **Johanka** – Na konci refrénu upraveno na „soudnej den“.
 - **Když je v Praze hic** – Ve druhé sloce je „tam s milou chodíme“.
