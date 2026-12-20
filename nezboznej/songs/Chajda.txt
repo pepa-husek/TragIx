@@ -6,8 +6,8 @@ ZC:
 E: 2007, 2012, 2025
 K:
 
-1: (A)V dáli (D)za ho(A)rama stojí (E)chajda ma(A)lá.
-   (A)V dáli (D)za ho(A)rama stojí (E)chajda ma(A)lá.
+1: (A)V dáli (D)za ho(A)rama (D)stojí (E)chajda ma(A)lá.
+   (A)V dáli (D)za ho(A)rama (D)stojí (E)chajda ma(A)lá.
    (D)Pod ní teče (A)řeka, nad ní (E)černá (A)ská(A7)la.
    (D)Pod ní teče (A)řeka, nad ní (E)černá (A)skála.
 

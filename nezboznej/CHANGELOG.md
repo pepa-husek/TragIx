@@ -12,13 +12,13 @@ Máte první tištěný zpěvník z roku 2025? V části [2025.5 oproti tištěn
 - **Antarktida** – Odstranění čárky před „naposledy“., Odstranění čárky za „všude“., Doplnění čárky za „Tučňák“., Odstranění čárky před slučovacím „a“., Doplnění čárky před „že“., Doplnění čárky za „Eskymákům“., Odstranění čárky před „a pak“., Doplnění čárky za „sob“. Akord D začíná na slově „si“.
 - **Až se k nám právo vrátí** – Doplnění čárky před „až se narovnám“. Verš začíná „Já nechci už kývat“.
 - **Až vzlétnou ptáci** – Doplnění čárky za „hrával“., Doplnění čárky za „drak“., Doplnění čárky za „líto“., Odstranění čárky mezi přísudkem a podmětem. Upraveny verše „vzpomínka mi zůstává“ a „na dlani sníh dětství tál“ a čárky za „šel“, „chtěl“, „tál“ a „předtím“.
-- **Babička Mary** – Odstranění čárky za slovem „chata“., Doplnění čárky za „zhasne“., Doplnění čárky za „cvakla“. Upraveno na „křepce hřebce“, „Polnice“ a „Stoletou Mary“. Na konci verše s hřebcem se hraje E7.
-- **Barbora píše z tábora** – Vrácena původní čárka za „že“. Doplněna čárka před „Stýve“ a otazník v závěru. „Plávkách“ upraveno na „plavkách“.
+- **Babička Mary** – Odstranění čárky za slovem „chata“., Doplnění čárky za „zhasne“., Doplnění čárky za „cvakla“. Upraveno na „křepce hřebce“, „Polnice“ a „Stoletou Mary“. Na konci verše s hřebcem se hraje E7. Na slově „křepčí“ přibyl Dm a E7 se přesunul na „chlapské“.
+- **Barbora píše z tábora** – Vrácena původní čárka za „že“. Doplněna čárka před „Stýve“ a otazník v závěru. „Plávkách“ upraveno na „plavkách“. Na prvním „nenarodila“ v závěrečném verši se hraje Em7 místo Em.
 - **Bim Bam** – Doplnění čárky za „Látky“., Doplnění čárky za „šperky“. Na druhé slabice slova „hráli“ se hraje A místo D.
 - **Bodláky ve vlasech** – Odstranění čárky za slovem „baví“., Odstranění čárky za slovem „zprávy“., Doplnění čárky před „že“., Odstranění čárky za slovem „baví“ v závěrečné sloce.
 - **Buchet je spousta** – Odstranění čárky před přirovnáním., Odstranění čárky mezi podmětem a přísudkem., Oddělení oslovení čárkami.
 - **Cesta** – Odstranění čárky před „se prát“., Doplnění čárky za vedlejší větou., Odstranění čárky před podmětem „svodidla“., Odstranění čárky před slučovacím „a“., Odstranění čárky ve spojení „zpívat a hrát“., Odstranění čárky ve spojení „líbat a stát“., Odstranění čárky za „stát“., Odstranění čárky před „a vlastně“. Upraveno na „na lusknutí prstů“.
-- **Chajda** – Oddělení oslovení „kamaráde“ čárkami. Upraveno na „hledaj chajdu svoji“.
+- **Chajda** – Oddělení oslovení „kamaráde“ čárkami. Upraveno na „hledaj chajdu svoji“. V obou úvodních verších přibyl D na slově „stojí“.
 - **Chodím po Broadwayi** – Doplněna čárka za „sem a tam“ v první sloce.
 - **Chvíle** – Odstranění čárky za slovem „loučí“., Odstranění čárky mezi podmětem a přísudkem., Odstranění čárky za „neutíkaj'“.
 - **Což se mně má milá** – Doplnění čárky za oslovením „má milá“., Doplnění tečky před koncem repetice., Doplnění tečky za třetím „jsem“. „Kuželík“ změněno na „kuželíček“.
@@ -86,8 +86,8 @@ Máte první tištěný zpěvník z roku 2025? V části [2025.5 oproti tištěn
 - **Co jsem měl dnes k obědu** – Upraveny čárky u „Představte si“ a znění „koprovou vode dna dala tetka hodná“. A7 v první sloce a H7 v refrénu začínají na „k obědu“. Doplněna mezera po čárce u „se zelím“.
 - **Co z tebe bude** – Upraveny čárky u „já, pane učitel“, „pláž, ne tvou kancelář“ a „Občas se zdá“. V refrénu C začíná na „milovat“ a Dm na „poznat“. U „tak se mě všude“ upravena mezera za akordem.
 - **Darmoděj** – Za „a já jsem náhle věděl“ doplněno „ano“. Akord E7 začíná na slově „vyhýbá“.
-- **David a Goliáš** – Upraveno na „co zla natropí“ a „jako pštrosi“. Doplněn otazník za „dopadu“ a upraveny čárky ve třetí a páté sloce a v závěru.
-- **Dělání** – V první sloce spojeno „když máš potíže“ a „tak dej“ čárkou.
+- **David a Goliáš** – Upraveno na „co zla natropí“ a „jako pštrosi“. Doplněn otazník za „dopadu“ a upraveny čárky ve třetí a páté sloce a v závěru. Po slově „saně“ se hraje G7 místo G.
+- **Dělání** – V první sloce spojeno „když máš potíže“ a „tak dej“ čárkou. Na slově „Žal“ se hraje G místo Em a na konci refrénu po slově „lék“ přibyl D7.
 - **Džungle ztichla** – Odstraněny čárky za „vlků“, „smečky“ a „začne“.
 - **Hallelujah** – Ve druhé sloce změněno „in the moonlight“ na „and the moonlight“.
 - **Hey Jude** – V obou mezizpěvech změněno „shoulders“ na „shoulder“. V poslední sloce je „then you begin“.
@@ -101,6 +101,10 @@ Máte první tištěný zpěvník z roku 2025? V části [2025.5 oproti tištěn
 - **Orlice** – V první sloce je „na pěvuší hnízda“.
 - **Pletenka** – Ve druhé sloce je „semletých mých myšlenek vál“.
 - **Čerešně** – V první sloce změněno „házali“ na „hádzali“.
+- **Bratříčku, zavírej vrátka** – Na slovech „vojáci“ a „vrátka“ se hraje H7 místo H.
+- **Buráky** – Na prvním „hou“ v refrénu přibyl D.
+- **Húsličky** – Na prvním „poválané“ přibyl E.
+- **Jožin z bažin** – V první sloce se na poslední slabice jména „Jožin“ hraje G7 místo G.
 
 ## 2025.5 oproti tištěné 2025.1
 

@@ -9,7 +9,7 @@ K:
 1: (Am)Štěchovická laguna když dřímá v zadumaném stínu Kordylér,
    (Dm)pirát zkrva(Am)venou šerpu ždímá, (H7)šerif si láduje revol(E)ver.
    (Am)Pikovická rýžoviště zlata čeří se v příboji Sázavy,
-   (Dm)ale zato (Am)krčmářova chata (E7)křepčí rykem chlapské zába(Am)vy.
+   (Dm)ale zato (Am)krčmářova chata (Dm)křepčí rykem (E7)chlapské zába(Am)vy.
 
    (G7)Když tu náhle, co se (C)děje, (G7)divný šelest houštím (C)spěje,
    (G7)plch, (G7)skunk, (C)vše (E7)utíká (F)po stráni od (F"dim)Mední(E)ka.
