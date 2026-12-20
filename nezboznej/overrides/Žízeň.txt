@@ -6,10 +6,10 @@ ZC:
 E: 2025
 K:
 
-1: Když (C)kapky deště buší na (F)rozpá(Am)le(G)nou  (C)zem,
-   já toužím celou duší dát (F)živou vodu (C)všem.
-   Už v knize knih je psáno: bez (F)vody  (Am)ne(G)lze (C)žít,
-   však ne každému je dáno z (F)řeky pravdy (C)pít.
+1: Když (C)kapky deště buší na (Fmaj7)rozpá(Am)le(G)nou  (C)zem,
+   já toužím celou duší dát (Fmaj7)živou vodu (C)všem.
+   Už v knize knih je psáno: bez (Fmaj7)vody  (Am)ne(G)lze (C)žít,
+   však ne každému je dáno z (Fmaj7)řeky pravdy (C)pít.
 
 R: Já mám (G)žízeň, věčnou (C)ží(C7)zeň, 
    stačí (F)říct, kde najdu (C)vláhu

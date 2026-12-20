@@ -59,7 +59,7 @@ Máte první tištěný zpěvník z roku 2025? V části [2025.5 oproti tištěn
 - **Toulavej** – upřesněna interpunkce u „ku jeden, z“.
 - **Trh ve Scarborough** – upřesněna interpunkce u „kvést tak“. „Šípový trn“ změněno na „šípkový trn“.
 - **Ukolébavka** – upřesněna interpunkce u „Kuba Lenka máma“, upřesněna interpunkce u „zavoláte zbiju“.
-- **Už to nenapravím** – upřesněna interpunkce u „jsem hlavu jako střep a“, upřesněna interpunkce u „dost kolik“.
+- **Už to nenapravím** – upřesněna interpunkce u „jsem hlavu jako střep a“, upřesněna interpunkce u „dost kolik“. V první sloce při „nechalas’ mi vrátka“ zůstává Dm.
 - **Valčíček** – upřesněna interpunkce u „ruku pojď půjdeme“, upřesněna interpunkce u „nevadí že“, upřesněna interpunkce u „pouto co“, upřesněna interpunkce u „ti (A7)lásko dát“.
 - **Vlaštovko leť** – upřesněna interpunkce u „Vlaštovko leť“.
 - **Zítra ráno v pět** – upřesněna interpunkce u „jak jsem žil a stejně“.
@@ -98,13 +98,16 @@ Máte první tištěný zpěvník z roku 2025? V části [2025.5 oproti tištěn
 - **Když je v Praze hic** – Ve druhé sloce je „tam s milou chodíme“.
 - **Když náš táta hrál** – Ve čtvrté sloce upraveno na „měsíc, potom zdá se mi“.
 - **Kozel** – Třetí sloka začíná „Zapískal vlak“.
-- **Orlice** – V první sloce je „na pěvuší hnízda“.
+- **Orlice** – V první sloce je „na pěvuší hnízda“. V mezihře na slově „kolem“ se hraje A/E místo A.
 - **Pletenka** – Ve druhé sloce je „semletých mých myšlenek vál“.
 - **Čerešně** – V první sloce změněno „házali“ na „hádzali“.
 - **Bratříčku, zavírej vrátka** – Na slovech „vojáci“ a „vrátka“ se hraje H7 místo H.
 - **Buráky** – Na prvním „hou“ v refrénu přibyl D.
 - **Húsličky** – Na prvním „poválané“ přibyl E.
 - **Jožin z bažin** – V první sloce se na poslední slabice jména „Jožin“ hraje G7 místo G.
+- **Mlýny** – Na slově „na“ ve spojení „na minuty“ se hraje C místo C7.
+- **Rád chodím na poštu** – Na konci verše s „hazardem“ zůstává D.
+- **Žízeň** – Ve všech čtyřech verších první sloky se hraje Fmaj7 místo F.
 
 ## 2025.5 oproti tištěné 2025.1
 
