@@ -4,60 +4,27 @@ Máte první tištěný zpěvník z roku 2025? V části [2025.5 oproti tištěn
 
 ## Rozpracováno
 
-- **Amazonka** – v prvním refrénu opraveno „stejnou barvu“ na „stejnou barvou“ a v závěrečném refrénu „z paneláků“ na „z paneláku“.
-- **Andělská** – Oprava zpívané koncovky na „nadechnem“.
-- **Až se k nám právo vrátí** – Obnovení doloženého začátku verše „Já nechci už kývat“.
-- **Až vzlétnou ptáci** – opraveny verše „vzpomínka mi zůstává“ a „na dlani sníh dětství tál“.
-- **Babička Mary** – upraven slovosled na „křepce hřebce“, v závěru doplněno „Stoletou“ a ve volební sloce opraveno „pravice“ na „Polnice“.
-- **Bláznova ukolébavka** – opraveno „bláznů“ na „bláznům“.
-- **Carpe diem** – ve třetí sloce doplněno „už“ před „nejde vyplnit“.
-- **Cesta** – Oprava zpívané koncovky ve slově „prstů“.
-- **Cizinec** – Úprava koncovky na „každý“., Úprava koncovky na „každém“.
-- **Darmoděj** – doplněno „ano“ do verše „a já jsem náhle věděl“.
-- **Hallelujah** – Opravit spojení krásy a měsíčního světla.
-- **Hey Jude** – Použít jednotné číslo shoulder v prvním mezizpěvu., Použít jednotné číslo shoulder ve druhém mezizpěvu., Opravit závěr čtvrté sloky na you begin.
-- **Holubí dům** – Oprava přívlastku na „roubenou“., Odstranění nadbytečného „jen“ v refrénu.
-- **Hráz** – Oprava spojovacího výrazu ve druhé sloce.
-- **Húsličky** – Oprava nářečního výrazu na konci třetí sloky.
-- **Jdem zpátky do lesů** – Obnovení doloženého příslovce „zrovna“., Úprava zájmena podle shodných přepisů., Doplnění spojky před „jestli“.
-- **Jdou po mně, jdou** – Obnovení slovesa „být“ v závěrečném refrénu.
-- **Johanka** – Opravit začátek refrénu., Obnovit doloženou zpívanou koncovku.
-- **Když jde malý bobr spát** – Oprava jména ve druhém refrénu.
-- **Když je v Praze hic** – Oprava doprovodu vypravěče ve druhé sloce.
-- **Když mě brali za vojáka** – Doplnění zájmena před akord Dm., Doplnění zájmena ve třetí sloce., Doplnění spojky v páté sloce., Doplnění spojky před závěr páté sloky., Obnovení zpívané koncovky přídavného jména., Doplnění spojky před závěr šesté sloky., Oprava označení vojáka v poslední sloce.
-- **Když náš táta hrál** – Obnovení doložené návaznosti ve čtvrté sloce.
-- **Kozel** – Oprava začátku třetí sloky na „Zapískal vlak“.
-- **Orlice** – „pyruších“ změněno na „pěvuších“.
-- **Pletenka** – „semletý mých myšlenek vál“ změněno na „semletých mých myšlenek pár“.
-- **Trh ve Scarborough** – „šípový“ změněno na „šípkový“.
-- **Čerešně** – „házali“ změněno na „hádzali“.
-
 - **A pak** – doplněna tečka za větou „zavládne klid“ ve druhé sloce.
-- **Amnestie** – ve druhé sloce doplněna čárka za „Koukám“.
-- **Andělská** – Doplnění čárky před „kam“., Oddělení opakovaného slovesa čárkou., Odstranění čárky za předložkou „za“., Odstranění čárky mezi přívlastkem a podstatným jménem., Doplnění čárky před „co“., Oddělení opakované výzvy čárkou i ve třetí sloce.
+- **Amnestie** – ve druhé sloce doplněna čárka za „Koukám“. Fm začíná na poslední slabice slova „nedožije“.
+- **Andělská** – Doplnění čárky před „kam“., Oddělení opakovaného slovesa čárkou., Odstranění čárky za předložkou „za“., Odstranění čárky mezi přívlastkem a podstatným jménem., Doplnění čárky před „co“., Oddělení opakované výzvy čárkou i ve třetí sloce. V první sloce změněno „nadechne“ na „nadechnem“.
 - **Ani k stáru** – Odstranění nadbytečné mezery za akordem F., Odstranění nadbytečné mezery za akordem Em/G., Spojení částice „-li“ se slovesem bez mezer.
-- **Antarktida** – Odstranění čárky před „naposledy“., Odstranění čárky za „všude“., Doplnění čárky za „Tučňák“., Odstranění čárky před slučovacím „a“., Doplnění čárky před „že“., Doplnění čárky za „Eskymákům“., Odstranění čárky před „a pak“., Doplnění čárky za „sob“.
-- **Až se k nám právo vrátí** – Doplnění čárky před „až se narovnám“.
-- **Až vzlétnou ptáci** – upraveny čárky u „hrával“, „drak“, „líto“, „šel, kam chtěl“, „sníh dětství tál“ a „předtím, nežli vzlétnou“.
-- **Babička Mary** – Odstranění čárky za slovem „chata“., Doplnění čárky za „zhasne“., Doplnění čárky za „cvakla“.
-- **Barbora píše z tábora** – doplněna čárka před „Stýve“ a otazník v závěru. „Plávkách“ opraveno na „plavkách“.
+- **Antarktida** – Odstranění čárky před „naposledy“., Odstranění čárky za „všude“., Doplnění čárky za „Tučňák“., Odstranění čárky před slučovacím „a“., Doplnění čárky před „že“., Doplnění čárky za „Eskymákům“., Odstranění čárky před „a pak“., Doplnění čárky za „sob“. Akord D začíná na slově „si“.
+- **Až se k nám právo vrátí** – Doplnění čárky před „až se narovnám“. Verš začíná „Já nechci už kývat“.
+- **Až vzlétnou ptáci** – Doplnění čárky za „hrával“., Doplnění čárky za „drak“., Doplnění čárky za „líto“., Odstranění čárky mezi přísudkem a podmětem. Upraveny verše „vzpomínka mi zůstává“ a „na dlani sníh dětství tál“ a čárky za „šel“, „chtěl“, „tál“ a „předtím“.
+- **Babička Mary** – Odstranění čárky za slovem „chata“., Doplnění čárky za „zhasne“., Doplnění čárky za „cvakla“. Upraveno na „křepce hřebce“, „Polnice“ a „Stoletou Mary“. Na konci verše s hřebcem se hraje E7.
+- **Barbora píše z tábora** – Vrácena původní čárka za „že“. Doplněna čárka před „Stýve“ a otazník v závěru. „Plávkách“ upraveno na „plavkách“.
 - **Bim Bam** – Doplnění čárky za „Látky“., Doplnění čárky za „šperky“.
 - **Bodláky ve vlasech** – Odstranění čárky za slovem „baví“., Odstranění čárky za slovem „zprávy“., Doplnění čárky před „že“., Odstranění čárky za slovem „baví“ v závěrečné sloce.
 - **Buchet je spousta** – Odstranění čárky před přirovnáním., Odstranění čárky mezi podmětem a přísudkem., Oddělení oslovení čárkami.
-- **Cesta** – Odstranění čárky před „se prát“., Doplnění čárky za vedlejší větou., Odstranění čárky před podmětem „svodidla“., Odstranění čárky před slučovacím „a“., Odstranění čárky ve spojení „zpívat a hrát“., Odstranění čárky ve spojení „líbat a stát“., Odstranění čárky za „stát“., Odstranění čárky před „a vlastně“.
-- **Chajda** – odděleno oslovení „kamaráde“ čárkami a opraveno „chajdu svojí“ na „chajdu svoji“.
-- **Chodím po Broadwayi** – doplněna čárka za „sem a tam“ v první sloce.
+- **Cesta** – Odstranění čárky před „se prát“., Doplnění čárky za vedlejší větou., Odstranění čárky před podmětem „svodidla“., Odstranění čárky před slučovacím „a“., Odstranění čárky ve spojení „zpívat a hrát“., Odstranění čárky ve spojení „líbat a stát“., Odstranění čárky za „stát“., Odstranění čárky před „a vlastně“. Upraveno na „na lusknutí prstů“.
+- **Chajda** – Oddělení oslovení „kamaráde“ čárkami. Upraveno na „hledaj chajdu svoji“.
+- **Chodím po Broadwayi** – Doplněna čárka za „sem a tam“ v první sloce.
 - **Chvíle** – Odstranění čárky za slovem „loučí“., Odstranění čárky mezi podmětem a přísudkem., Odstranění čárky za „neutíkaj'“.
-- **Co jsem měl dnes k obědu** – upraveny čárky ve verši „Představte si“ a opraveno znění „koprovou vode dna dala tetka hodná“.
-- **Co z tebe bude** – upraveny čárky u „já, pane učitel“, „pláž, ne tvou kancelář“ a „Občas se zdá, že účel dospívání“.
-- **Což se mně má milá** – doplněna čárka po oslovení „má milá“ a tečky za „kuřátkem“ a třetím „jsem“. „Kuželík“ opraveno na „kuželíček“.
-- **David a Goliáš** – upraveny čárky u „otočí“, „Víte“, „izotopy“, „v písku“ a „obnosy“, doplněn otazník za „dopadu“ a opraveno znění „co zla natropí“ a „jako pštrosi“.
-- **Dej mi víc své lásky** – odstraněna čárka za „vlásky“ a opraveno „aů“ na „aú“ v prvním verši.
-- **Dělání** – „když máš potíže“ a „tak dej“ spojeny čárkou.
+- **Což se mně má milá** – Doplnění čárky za oslovením „má milá“., Doplnění tečky před koncem repetice., Doplnění tečky za třetím „jsem“. „Kuželík“ změněno na „kuželíček“.
+- **Dej mi víc své lásky** – Odstranění čárky za „vlásky“. V prvním verši změněno „aů“ na „aú“.
 - **Dokud se zpívá ještě se neumřelo** – Doplnění čárky před přístavkem., Doplnění čárky za přístavkem., Doplnění čárky za „zpívá“., Doplnění čárky za „vím“., Doplnění čárky za „zpívá“., Doplnění čárky za „chvílí“., Doplnění čárky za „zpívá“., Oddělení opakovaného „houpe to“., Doplnění čárky za „zpívá“., Oddělení oslovení „Lidi“., Doplnění čárky za „zpívá“.
 - **Dva Havrani** – Odstranění čárky před slučovacím „a“.
-- **Dva roky prázdnin** – odstraněny čárky za „neleká“ a „nám“, doplněna čárka po „zítra“.
-- **Džungle ztichla** – odstraněny čárky za „smečky“, „vlků“ a „začne“.
+- **Dva roky prázdnin** – Odstranění čárky mezi přísudkem a podmětem., Odstranění čárky před slovem „příletem“. Doplněna čárka za „zítra“.
 - **Elektrický valčík** – Odstranění nadbytečné mezery po čárce.
 - **Ezop a brabenec** – Odstranění čárky ve spojení „čemu že“., Doplnění čárky před vedlejší větou s „ať“.
 - **Eště som sa neoženil** – Doplnění čárky mezi větami úvodního verše., Doplnění čárky za posledním „mele“.
@@ -72,7 +39,7 @@ Máte první tištěný zpěvník z roku 2025? V části [2025.5 oproti tištěn
 - **Já budu chodit po špičkách** – Nahradit dvojitou mezeru čárkou a mezerou.
 - **Kapr** – Oddělit vytčený podmět čárkou., Doplnit čárku před oslovením „kapře milý“.
 - **Každý ráno** – Doplnit čárku před „když“., Doplnit čárku před „když“ v refrénu., Doplnit čárku před „až“., Oddělit vedlejší větu před „já najdu tě“., Doplnit čárku po „ať chceš nebo ne“ v závěru.
-- **Když mě brali za vojáka** – Ukončení otázky před závěrečnou odpovědí.
+- **Když mě brali za vojáka** – Ukončení otázky před závěrečnou odpovědí. V poslední sloce změněno „do vojáčka“ na „do vojáka“.
 - **Kolik je na světě** – Doplnění čárky za „vyjde“ v prvním refrénu., Doplnění čárky za „zajde“ ve druhém refrénu.
 - **Kometa** – Doplnění čárky za „spojuje“., Odstranění čárky za „reliéf“.
 - **Léto s tebou** – upřesněna interpunkce u „rád když“, upřesněna interpunkce u „vychází (E4)tak“, upřesněna interpunkce u „rád když“, upřesněna interpunkce u „sny co se mi budou zdát když“, upřesněna interpunkce u „chvíle které“.
@@ -89,17 +56,17 @@ Máte první tištěný zpěvník z roku 2025? V části [2025.5 oproti tištěn
 - **Take Me Home, Country Roads** – upřesněna interpunkce u „roads take“, upřesněna interpunkce u „ginia mountain“.
 - **Taši delé** – upřesněna interpunkce u „slunce co“.
 - **Toulavej** – upřesněna interpunkce u „ku jeden, z“.
-- **Trh ve Scarborough** – upřesněna interpunkce u „kvést tak“.
+- **Trh ve Scarborough** – upřesněna interpunkce u „kvést tak“. „Šípový trn“ změněno na „šípkový trn“.
 - **Ukolébavka** – upřesněna interpunkce u „Kuba Lenka máma“, upřesněna interpunkce u „zavoláte zbiju“.
 - **Už to nenapravím** – upřesněna interpunkce u „jsem hlavu jako střep a“, upřesněna interpunkce u „dost kolik“.
 - **Valčíček** – upřesněna interpunkce u „ruku pojď půjdeme“, upřesněna interpunkce u „nevadí že“, upřesněna interpunkce u „pouto co“, upřesněna interpunkce u „ti (A7)lásko dát“.
 - **Vlaštovko leť** – upřesněna interpunkce u „Vlaštovko leť“.
 - **Zítra ráno v pět** – upřesněna interpunkce u „jak jsem žil a stejně“.
 
-- **Arizona** – opraveno pomocné sloveso „jsem“ a tvar „Colorédem“ na „Colorádem“.
+- **Arizona** – Oprava pomocného slovesa „jsem“. Změněno „Colorédem“ na „Colorádem“.
 - **Bedna od Whisky** – Oprava skloňovaného jména Bill.
 - **Bonsoir mademoiselle paris** – Oprava francouzského názvu bulváru.
-- **Dezertér** – opraveno „šavleva“ na „šavlema“ a doplněny čárky kolem „má milá“ v prvním verši.
+- **Dezertér** – Oprava překlepu „šavleva“ na „šavlema“. Oslovení „má milá“ v prvním verši odděleno čárkami.
 - **Dva Havrani** – Velké písmeno na začátku přímé řeči.
 - **Eště som sa neoženil** – Velké písmeno na začátku nové věty.
 - **Hlídač krav** – Velké počáteční písmeno v názvu svátků.
@@ -111,6 +78,28 @@ Máte první tištěný zpěvník z roku 2025? V části [2025.5 oproti tištěn
 - **Slavíci z Madridu** – opraven zápis „ at mi“ na „ ať mi“.
 - **Trh ve Scarborough** – opraven zápis „pro mně“ na „pro mě“.
 - **Těšínská** – opraven polský zápis příjmení Kamińskich.
+
+- **Amazonka** – V refrénech upraveno na „stejnou barvou“ a „z paneláku“.
+- **Bláznova ukolébavka** – „Bláznů“ změněno na „bláznům“.
+- **Cizinec** – V refrénu upraveno na „každý z nás“ a „na každém nároží“.
+- **Co jsem měl dnes k obědu** – Upraveny čárky u „Představte si“ a znění „koprovou vode dna dala tetka hodná“. A7 v první sloce a H7 v refrénu začínají na „k obědu“. Doplněna mezera po čárce u „se zelím“.
+- **Co z tebe bude** – Upraveny čárky u „já, pane učitel“, „pláž, ne tvou kancelář“ a „Občas se zdá“. V refrénu C začíná na „milovat“ a Dm na „poznat“. U „tak se mě všude“ upravena mezera za akordem.
+- **Darmoděj** – Za „a já jsem náhle věděl“ doplněno „ano“.
+- **David a Goliáš** – Upraveno na „co zla natropí“ a „jako pštrosi“. Doplněn otazník za „dopadu“ a upraveny čárky ve třetí a páté sloce a v závěru.
+- **Dělání** – V první sloce spojeno „když máš potíže“ a „tak dej“ čárkou.
+- **Džungle ztichla** – Odstraněny čárky za „vlků“, „smečky“ a „začne“.
+- **Hallelujah** – Ve druhé sloce změněno „in the moonlight“ na „and the moonlight“.
+- **Hey Jude** – V obou mezizpěvech změněno „shoulders“ na „shoulder“. V poslední sloce je „then you begin“.
+- **Holubí dům** – V refrénu je „stáj roubenou“ a „chtěl pro ni žít“.
+- **Hráz** – Ve druhé sloce je „a pak je tu den“.
+- **Jdem zpátky do lesů** – Ve třetí sloce upraveno na „máváš na mě korunou“ a doplněno „a“ před „jestli“.
+- **Johanka** – Na konci refrénu upraveno na „soudnej den“.
+- **Když je v Praze hic** – Ve druhé sloce je „tam s milou chodíme“.
+- **Když náš táta hrál** – Ve čtvrté sloce upraveno na „měsíc, potom zdá se mi“.
+- **Kozel** – Třetí sloka začíná „Zapískal vlak“.
+- **Orlice** – V první sloce je „na pěvuší hnízda“.
+- **Pletenka** – Ve druhé sloce je „semletých mých myšlenek vál“.
+- **Čerešně** – V první sloce změněno „házali“ na „hádzali“.
 
 ## 2025.5 oproti tištěné 2025.1
 
