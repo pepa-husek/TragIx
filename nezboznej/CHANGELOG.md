@@ -4,6 +4,7 @@ Máte první tištěný zpěvník z roku 2025? V části [2025.5 oproti tištěn
 
 ## Rozpracováno
 
+- **PDF 2025.6** – zapracovány schválené opravy a přeneseny uložené posuny z finálního PDF 2025.5.
 - **A pak** – doplněna tečka za větou „zavládne klid“ ve druhé sloce.
 - **Amnestie** – ve druhé sloce doplněna čárka za „Koukám“. Fm začíná na poslední slabice slova „nedožije“.
 - **Andělská** – Doplnění čárky před „kam“., Oddělení opakovaného slovesa čárkou., Odstranění čárky za předložkou „za“., Odstranění čárky mezi přívlastkem a podstatným jménem., Doplnění čárky před „co“., Oddělení opakované výzvy čárkou i ve třetí sloce. V první sloce změněno „nadechne“ na „nadechnem“.
