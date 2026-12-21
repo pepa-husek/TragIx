@@ -1,16 +1,19 @@
 # Nezbožnej – co se změnilo
 
-Máte první tištěný zpěvník z roku 2025? Změny od prvního tisku najdete v přehledech [2025.5](#20255-oproti-tištěné-20251) a [2025.6](#20256-oproti-20255).
+Máte první tištěný zpěvník z roku 2025? [Přehled změn v 2025.6](#20256-oproti-tištěné-20251) popisuje změny od prvního tisku.
 
 ## Rozpracováno
 
 Zatím bez změn.
 
-## 2025.6 oproti 2025.5
+## 2025.6 oproti tištěné 2025.1
 
-- **Texty** – opraveny překlepy, interpunkce a schválené varianty textů. V *Orlici* je „na pěvuší hnízda“, v *Pletence* „semletých mých myšlenek vál“.
-- **Akordy** – zapracovány změny po vyzkoušení na kytaru. V *Bratříčku, zavírej vrátka* se na „vojáci“ a „vrátka“ hraje H7. V *Mlýnech* se na „na minuty“ hraje C a v *Rád chodím na poštu* po slově „hazardem“ zůstává D.
-- **PDF pro tisk** – stejných 156 stran A5 a stejných 231 písní ve stejném pořadí. Všechny písně zůstaly na původních stranách. Přenesených je všech 20 uložených posunů sazby a odkazy v rejstříku vedou na stejná místa. [Vydání 2025.6](https://github.com/pepa-husek/TragIx/releases/tag/nezboznej-2025.6)
+- **Přibyly 3 písně** – *Mám ráda kytky* (str. 146), *Pletenka* (str. 147) a *Skautka, jak má být* (str. 148). Listopadový dodatek začíná na straně 146. Zpěvník má celkem 231 písní.
+- **Stránky a sazba** – všech 228 původních písní začíná na stejných stranách jako v prvním tisku. Čísla stran mají pevnou výšku u spodního okraje. V prvním tisku se čísla na levých stranách místy ořízla. [Poznámky k opravě](https://github.com/pepa-husek/TragIx/blob/51ad7262fd018e52eff4ffd9c856e77d7659244f/Oggy_notes.txt)
+- **Dvojstrany** – u písní *Antarktida*, *Černá díra*, *Hlídač krav*, *Holky z naší školky*, *Soudný den*, *Taši delé* a *Už to nenapravím* je přechod na pravou stranu mezi slokami nebo před refrénem. *Táborová ukolébavka* se vejde na stranu 113.
+- **Názvy a texty** – v rejstříku jsou opravené názvy *Dva roky prázdnin* a *Chodím po Broadwayi*. Zápis „Broadwayi“ je opravený i v textu. Další změny zahrnují překlepy, interpunkci a dohodnuté varianty textů.
+- **Akordy a hmaty** – zapracovány změny po vyzkoušení na kytaru. V přehledu hmatů jsou opravené Fmaj a Am a přibyl Hm7 s basem fis.
+- **PDF pro tisk** – 156 stran A5, číslo verze na titulní straně a odkazy z rejstříku na všech 231 písní. [Vydání 2025.6](https://github.com/pepa-husek/TragIx/releases/tag/nezboznej-2025.6)
 
 <details>
 <summary>Podrobný přehled pro vydání 2025</summary>
@@ -19,7 +22,7 @@ Zatím bez změn.
 - **Amnestie** – Ve druhé sloce doplněna čárka za „Koukám“. Fm začíná na poslední slabice slova „nedožije“.
 - **Andělská** – Doplnění čárky před „kam“. Oddělení opakovaného slovesa čárkou. Odstranění čárky za předložkou „za“. Odstranění čárky mezi přívlastkem a podstatným jménem. Doplnění čárky před „co“. Oddělení opakované výzvy čárkou i ve třetí sloce. V první sloce změněno „nadechne“ na „nadechnem“.
 - **Ani k stáru** – Odstranění nadbytečné mezery za akordem F. Odstranění nadbytečné mezery za akordem Em/G. Spojení částice „-li“ se slovesem bez mezer.
-- **Antarktida** – Odstranění čárky před „naposledy“. Odstranění čárky za „všude“. Doplnění čárky za „Tučňák“. Odstranění čárky před slučovacím „a“. Doplnění čárky před „že“. Doplnění čárky za „Eskymákům“. Odstranění čárky před „a pak“. Doplnění čárky za „sob“. Akord D začíná na slově „si“.
+- **Antarktida** – Odstranění čárky před „naposledy“. Odstranění čárky za „všude“. Doplnění čárky za „Tučňák“. Odstranění čárky před slučovacím „a“. Doplnění čárky před „že“. Doplnění čárky za „Eskymákům“. Odstranění čárky před „a pak“. Doplnění čárky za „sob“. Akord D začíná na slově „si“. Upraven zápis „jak to, že“. Ve třetí sloce je „na škodu není“ místo „na škodu nikdy není“.
 - **Až se k nám právo vrátí** – Doplnění čárky před „až se narovnám“. Verš začíná „Já nechci už kývat“.
 - **Až vzlétnou ptáci** – Doplnění čárky za „hrával“. Doplnění čárky za „drak“. Doplnění čárky za „líto“. Odstranění čárky mezi přísudkem a podmětem. Upraveny verše „vzpomínka mi zůstává“ a „na dlani sníh dětství tál“ a čárky za „šel“, „chtěl“, „tál“ a „předtím“.
 - **Babička Mary** – Odstranění čárky za slovem „chata“. Doplnění čárky za „zhasne“. Doplnění čárky za „cvakla“. Upraveno na „křepce hřebce“, „Polnice“ a „Stoletou Mary“. Na konci verše s hřebcem se hraje E7.
@@ -47,7 +50,7 @@ Zatím bez změn.
 - **Já budu chodit po špičkách** – Nahradit dvojitou mezeru čárkou a mezerou.
 - **Kapr** – Oddělit vytčený podmět čárkou. Doplnit čárku před oslovením „kapře milý“.
 - **Každý ráno** – Doplnit čárku před „když“. Doplnit čárku před „když“ v refrénu. Doplnit čárku před „až“. Oddělit vedlejší větu před „já najdu tě“. Doplnit čárku po „ať chceš nebo ne“ v závěru.
-- **Když mě brali za vojáka** – V poslední sloce je „do vojáka“ místo „do vojáčka“. Otazník v závěru je doplněn v zápisu pro starší vydání.
+- **Když mě brali za vojáka** – V poslední sloce je „do vojáka“ místo „do vojáčka“. Otazník v závěru je doplněn v zápisu pro starší vydání. Opraven zápis „na shledanou“.
 - **Kolik je na světě** – Doplnění čárky za „vyjde“ v prvním refrénu. Doplnění čárky za „zajde“ ve druhém refrénu.
 - **Kometa** – Doplnění čárky za „spojuje“. Odstranění čárky za „reliéf“.
 - **Léto s tebou** – Upřesněna interpunkce u „rád když“, upřesněna interpunkce u „vychází (E4)tak“, upřesněna interpunkce u „rád když“, upřesněna interpunkce u „sny co se mi budou zdát když“, upřesněna interpunkce u „chvíle které“.
@@ -55,35 +58,35 @@ Zatím bez změn.
 - **Měli jsme se potkat dřív** – Upřesněna interpunkce u „pohádkám stal“, upřesněna interpunkce u „dřív zdá“, upřesněna interpunkce u „sedmnáct čas“, upřesněna interpunkce u „slibů přísah“. Opraven zápis „najednou si tu“ na „najednou jsi tu“.
 - **Nad stádem koní** – Upřesněna interpunkce u „blbec když“, upřesněna interpunkce u „kámen co“.
 - **Okoř** – Upřesněna interpunkce u „dob co“.
-- **Povídej** – Upřesněna interpunkce u „dávno tak“.
+- **Povídej** – Upřesněna interpunkce u „dávno tak“. Opraven zápis „po mně“.
 - **Proklatej vůz** – Upřesněna interpunkce u „vozu ženo“.
 - **Rána v trávě** – Upřesněna interpunkce u „rádi (G)doufal“.
 - **Skládanka** – Upřesněna interpunkce u „dávám“.
 - **Stánky** – Upřesněna interpunkce u „poznávám jak“.
 - **Ta naše hospoda** – Upřesněna interpunkce u „doma já“.
-- **Take Me Home, Country Roads** – Upřesněna interpunkce u „roads take“, upřesněna interpunkce u „ginia mountain“.
+- **Take Me Home, Country Roads** – Upřesněna interpunkce u „roads take“, upřesněna interpunkce u „ginia mountain“. Opraveno „growing“ a doplněn člen ve spojení „I get a feeling“.
 - **Taši delé** – Upřesněna interpunkce u „slunce co“.
 - **Toulavej** – Upřesněna interpunkce u „ku jeden, z“.
 - **Trh ve Scarborough** – Upřesněna interpunkce u „kvést tak“. „Šípový trn“ změněno na „šípkový trn“. Opraven zápis „pro mně“ na „pro mě“.
-- **Ukolébavka** – Upřesněna interpunkce u „Kuba Lenka máma“, upřesněna interpunkce u „zavoláte zbiju“.
-- **Už to nenapravím** – Upřesněna interpunkce u „jsem hlavu jako střep a“, upřesněna interpunkce u „dost kolik“.
+- **Ukolébavka** – Upřesněna interpunkce u „Kuba Lenka máma“, upřesněna interpunkce u „zavoláte zbiju“. Ve druhé sloce doplněno „se“ ve spojení „kéž by se vám to splnilo“.
+- **Už to nenapravím** – Upřesněna interpunkce u „jsem hlavu jako střep a“, upřesněna interpunkce u „dost kolik“. Při opakovaném „zadní otevřená“ se hraje G a E7.
 - **Valčíček** – Upřesněna interpunkce u „ruku pojď půjdeme“, upřesněna interpunkce u „nevadí že“, upřesněna interpunkce u „pouto co“, upřesněna interpunkce u „ti (A7)lásko dát“.
 - **Vlaštovko leť** – Upřesněna interpunkce u „Vlaštovko leť“.
 - **Zítra ráno v pět** – Upřesněna interpunkce u „jak jsem žil a stejně“.
-- **Arizona** – Oprava pomocného slovesa „jsem“. Změněno „Colorédem“ na „Colorádem“.
+- **Arizona** – Oprava pomocného slovesa „jsem“. Změněno „Colorédem“ na „Colorádem“. Opraven zápis „dvě stě“.
 - **Bedna od Whisky** – Oprava skloňovaného jména Bill.
 - **Bonsoir mademoiselle paris** – Oprava francouzského názvu bulváru.
-- **Marie** – Opraven zápis „utkařovi“ na „utkařovy“.
+- **Marie** – Opraven zápis „utkařovi“ na „utkařovy“. Doplněna mezera za vsuvkou „(k)“.
 - **Přítel** – Opraven zápis „v(E)nás“ na „v (E)nás“, opraven zápis „nam“ na „nám“, opraven zápis „dni“ na „dní“.
 - **Slavíci z Madridu** – Opraven zápis „ at mi“ na „ ať mi“.
 - **Amazonka** – V refrénech upraveno na „stejnou barvou“ a „z paneláku“.
 - **Bláznova ukolébavka** – „Bláznů“ změněno na „bláznům“.
-- **Co z tebe bude** – Upraveny čárky u „já, pane učitel“, „pláž, ne tvou kancelář“ a „Občas se zdá“. V refrénu C začíná na „milovat“ a Dm na „poznat“. U „tak se mě všude“ upravena mezera za akordem.
+- **Co z tebe bude** – Upraveny čárky u „já, pane učitel“, „pláž, ne tvou kancelář“ a „Občas se zdá“. V refrénu C začíná na „milovat“ a Dm na „poznat“. U „tak se mě všude“ upravena mezera za akordem. Opraven zápis „sto pěti“.
 - **Darmoděj** – Za „a já jsem náhle věděl“ doplněno „ano“. Akord E7 začíná na slově „vyhýbá“.
 - **David a Goliáš** – Upraveno na „co zla natropí“ a „jako pštrosi“. Doplněn otazník za „dopadu“ a upraveny čárky ve třetí a páté sloce a v závěru. Po slově „saně“ se hraje G7 místo G.
 - **Dělání** – V první sloce spojeno „když máš potíže“ a „tak dej“ čárkou. Na slově „Žal“ se hraje G místo Em a na konci refrénu po slově „lék“ přibyl D7.
 - **Džungle ztichla** – Odstraněny čárky za „vlků“, „smečky“ a „začne“.
-- **Hallelujah** – Ve druhé sloce změněno „in the moonlight“ na „and the moonlight“.
+- **Hallelujah** – Ve druhé sloce změněno „in the moonlight“ na „and the moonlight“. Doplněno šest apostrofů ve třetí a čtvrté sloce.
 - **Hey Jude** – V obou mezizpěvech změněno „shoulders“ na „shoulder“. V poslední sloce je „then you begin“.
 - **Holubí dům** – V refrénu je „stáj roubenou“ a „chtěl pro ni žít“.
 - **Hráz** – Ve druhé sloce je „a pak je tu den“.
@@ -91,7 +94,7 @@ Zatím bez změn.
 - **Johanka** – Na konci refrénu upraveno na „soudnej den“.
 - **Když náš táta hrál** – Ve čtvrté sloce upraveno na „měsíc, potom zdá se mi“.
 - **Kozel** – Třetí sloka začíná „Zapískal vlak“.
-- **Orlice** – V první mezihře je „na pěvuší hnízda“.
+- **Orlice** – V první mezihře je „na pěvuší hnízda“. „Bílím praporem“ je opraveno na „bílým praporem“.
 - **Pletenka** – Ve druhé sloce je „semletých mých myšlenek vál“.
 - **Čerešně** – V první sloce změněno „házali“ na „hádzali“.
 - **Bratříčku, zavírej vrátka** – Na slovech „vojáci“ a „vrátka“ se hraje H7 místo H.
@@ -99,6 +102,19 @@ Zatím bez změn.
 - **Jožin z bažin** – V první sloce se na poslední slabice jména „Jožin“ hraje G7 místo G.
 - **Mlýny** – Na slově „na“ ve spojení „na minuty“ se hraje C místo C7.
 - **Rád chodím na poštu** – Na konci verše s „hazardem“ zůstává D.
+- **Banána** – Opraven zápis „tramvaj“.
+- **Hudsonský šífy** – Opraven zápis „nepřekládal“.
+- **Jaro** – „My čekaly“ změněno na „My čekali“.
+- **Lokomotiva** – Opraven zápis „sto padesáti“.
+- **Mršina** – Doplněna mezera za lomítkem před „stál jsem“.
+- **Rodné údolí** – Opraven zápis „na shledanou“.
+- **Šurean** – Doplněn kapodastr na 3. pražci a posunuty změny akordů ve slově „zapadá“.
+- **Táborová ukolébavka** – „Všichni je vítají“ změněno na „všichni mě vítají“.
+- **Trpasličí svatba** – Opraven zápis „Mendelssohnka“.
+- **Tři bratři** – „Smutné jde zvěst“ změněno na „smutná jde zvěst“.
+- **Válka růží** – „Sť“ opraveno na „Ať“.
+- **Vodácká holka** – Posunuty nástupy akordů v první sloce a v refrénu.
+- **Zatracenej život** – Opraven zápis „zavětřil“.
 
 </details>
 
@@ -114,38 +130,6 @@ Zatím bez změn.
 - **Cizinec** – V refrénu upraveno na „každý z nás“ a „na každém nároží“ (vydání 2007).
 - **Co jsem měl dnes k obědu** – Upraveny čárky u „Představte si“ a znění „koprovou vode dna dala tetka hodná“. A7 v první sloce a H7 v refrénu začínají na „k obědu“. Doplněna mezera po čárce u „se zelím“ (vydání 2007).
 - **Když je v Praze hic** – Ve druhé sloce je „tam s milou chodíme“ (vydání 2007, 2012).
-
-</details>
-
-## 2025.5 oproti tištěné 2025.1
-
-- **Přibyly 3 písně** – *Mám ráda kytky*, *Pletenka* a *Skautka, jak má být*. Dodatek z listopadu 2026 začíná na straně 146.
-- **Čísla stran** – v prvním tisku byla různě vysoko a na levých stranách se občas ořízla. Teď jsou v pevné výšce u spodního okraje. Všech 228 původních písní začíná na stejných stranách jako v prvním tisku. [Poznámky k opravě](https://github.com/pepa-husek/TragIx/blob/51ad7262fd018e52eff4ffd9c856e77d7659244f/Oggy_notes.txt)
-- **Rozložení na dvojstranách** – u písní *Antarktida*, *Černá díra*, *Hlídač krav*, *Holky z naší školky*, *Soudný den*, *Taši delé* a *Už to nenapravím* je přechod z levé strany na pravou nově mezi slokami nebo před refrénem. U *Táborové ukolébavky* se rozložení upravilo tak, aby celá píseň zůstala na straně 113.
-- **PDF** – na písně včetně dodatku se dá přejít kliknutím v rejstříku. Číslo verze je na titulní straně. Zkušební PDF nešlo do tisku. [Podklady 2025.5](https://github.com/pepa-husek/TragIx/tree/nezboznej-2025.5)
-- **Vodácká holka** – upraveno, na kterých slabikách se mění akordy v první sloce a refrénu.
-- **Už to nenapravím** – u opakovaného „zadní otevřená“ se hrají akordy G a E7.
-- **Šurean**, str. 113 – doplněn kapodastr na 3. pražci a posunuty změny akordů ve slově „zapadá“.
-- **Přehled kytarových hmatů** – opraveny hmaty pro Fmaj a Am, doplněn hmat pro Hm7 s basem fis.
-- **Názvy písní** – opraveny názvy *Dva roky prázdnin* a *Chodím po Broadwayi*. Zápis „Broadwayi“ je opravený i v textu.
-
-<details>
-<summary>Opravy textů a zápisu</summary>
-
-- **Antarktida**, str. 5–6 – upraven zápis „jak to, že“ a zkráceno „na škodu nikdy není“ na „na škodu není“.
-- **Arizona**, **Co z tebe bude** a **Lokomotiva** – opraven zápis číslovek „dvě stě“, „sto pěti“ a „sto padesáti“.
-- **Banána**, **Hudsonský šífy**, **Povídej**, **Trpasličí svatba** a **Zatracenej život** – opraveny zápisy „tramvaj“, „nepřekládal“, „po mně“, „Mendelssohnka“ a „zavětřil“.
-- **Hallelujah**, str. 34 – doplněno šest apostrofů, které se ve třetí a čtvrté sloce netiskly.
-- **Jaro**, str. 45 – „My čekaly“ → „My čekali“.
-- **Když mě brali za vojáka** a **Rodné údolí** – opraveno „na shledanou“.
-- **Marie** – doplněna mezera za vsuvkou „(k)“.
-- **Mršina**, str. 73 – doplněna mezera za lomítkem před „stál jsem“.
-- **Orlice**, str. 83 – „bílím praporem“ → „bílým praporem“.
-- **Táborová ukolébavka**, str. 113 – „všichni je vítají“ → „všichni mě vítají“.
-- **Take Me Home, Country Roads** – zapsáno „growing“ a doplněn člen „a“ ve spojení „I get a feeling“.
-- **Tři bratři**, str. 121 – „smutné jde zvěst“ → „smutná jde zvěst“.
-- **Ukolébavka** – ve druhé sloce doplněno „se“ ve spojení „kéž by se vám to splnilo“.
-- **Válka růží**, str. 129 – „Sť“ → „Ať“.
 
 </details>
 
