@@ -12,9 +12,9 @@ Máte první tištěný zpěvník z roku 2025? V části [2025.5 oproti tištěn
 - **Antarktida** – Odstranění čárky před „naposledy“., Odstranění čárky za „všude“., Doplnění čárky za „Tučňák“., Odstranění čárky před slučovacím „a“., Doplnění čárky před „že“., Doplnění čárky za „Eskymákům“., Odstranění čárky před „a pak“., Doplnění čárky za „sob“. Akord D začíná na slově „si“.
 - **Až se k nám právo vrátí** – Doplnění čárky před „až se narovnám“. Verš začíná „Já nechci už kývat“.
 - **Až vzlétnou ptáci** – Doplnění čárky za „hrával“., Doplnění čárky za „drak“., Doplnění čárky za „líto“., Odstranění čárky mezi přísudkem a podmětem. Upraveny verše „vzpomínka mi zůstává“ a „na dlani sníh dětství tál“ a čárky za „šel“, „chtěl“, „tál“ a „předtím“.
-- **Babička Mary** – Odstranění čárky za slovem „chata“., Doplnění čárky za „zhasne“., Doplnění čárky za „cvakla“. Upraveno na „křepce hřebce“, „Polnice“ a „Stoletou Mary“. Na konci verše s hřebcem se hraje E7. Na slově „křepčí“ přibyl Dm a E7 se přesunul na „chlapské“.
-- **Barbora píše z tábora** – Vrácena původní čárka za „že“. Doplněna čárka před „Stýve“ a otazník v závěru. „Plávkách“ upraveno na „plavkách“. Na prvním „nenarodila“ v závěrečném verši se hraje Em7 místo Em.
-- **Bim Bam** – Doplnění čárky za „Látky“., Doplnění čárky za „šperky“. Na druhé slabice slova „hráli“ se hraje A místo D.
+- **Babička Mary** – Odstranění čárky za slovem „chata“., Doplnění čárky za „zhasne“., Doplnění čárky za „cvakla“. Upraveno na „křepce hřebce“, „Polnice“ a „Stoletou Mary“. Na konci verše s hřebcem se hraje E7.
+- **Barbora píše z tábora** – Vrácena původní čárka za „že“. Doplněna čárka před „Stýve“ a otazník v závěru. „Plávkách“ upraveno na „plavkách“.
+- **Bim Bam** – Doplnění čárky za „Látky“., Doplnění čárky za „šperky“. V závěru refrénu se na druhé slabice slova „hráli“ hraje A místo D (vydání 2007).
 - **Bodláky ve vlasech** – Odstranění čárky za slovem „baví“., Odstranění čárky za slovem „zprávy“., Doplnění čárky před „že“., Odstranění čárky za slovem „baví“ v závěrečné sloce.
 - **Buchet je spousta** – Odstranění čárky před přirovnáním., Odstranění čárky mezi podmětem a přísudkem., Oddělení oslovení čárkami.
 - **Cesta** – Odstranění čárky před „se prát“., Doplnění čárky za vedlejší větou., Odstranění čárky před podmětem „svodidla“., Odstranění čárky před slučovacím „a“., Odstranění čárky ve spojení „zpívat a hrát“., Odstranění čárky ve spojení „líbat a stát“., Odstranění čárky za „stát“., Odstranění čárky před „a vlastně“. Upraveno na „na lusknutí prstů“.
@@ -59,7 +59,7 @@ Máte první tištěný zpěvník z roku 2025? V části [2025.5 oproti tištěn
 - **Toulavej** – upřesněna interpunkce u „ku jeden, z“.
 - **Trh ve Scarborough** – upřesněna interpunkce u „kvést tak“. „Šípový trn“ změněno na „šípkový trn“.
 - **Ukolébavka** – upřesněna interpunkce u „Kuba Lenka máma“, upřesněna interpunkce u „zavoláte zbiju“.
-- **Už to nenapravím** – upřesněna interpunkce u „jsem hlavu jako střep a“, upřesněna interpunkce u „dost kolik“. V první sloce při „nechalas’ mi vrátka“ zůstává Dm.
+- **Už to nenapravím** – upřesněna interpunkce u „jsem hlavu jako střep a“, upřesněna interpunkce u „dost kolik“.
 - **Valčíček** – upřesněna interpunkce u „ruku pojď půjdeme“, upřesněna interpunkce u „nevadí že“, upřesněna interpunkce u „pouto co“, upřesněna interpunkce u „ti (A7)lásko dát“.
 - **Vlaštovko leť** – upřesněna interpunkce u „Vlaštovko leť“.
 - **Zítra ráno v pět** – upřesněna interpunkce u „jak jsem žil a stejně“.
@@ -92,22 +92,20 @@ Máte první tištěný zpěvník z roku 2025? V části [2025.5 oproti tištěn
 - **Hallelujah** – Ve druhé sloce změněno „in the moonlight“ na „and the moonlight“.
 - **Hey Jude** – V obou mezizpěvech změněno „shoulders“ na „shoulder“. V poslední sloce je „then you begin“.
 - **Holubí dům** – V refrénu je „stáj roubenou“ a „chtěl pro ni žít“.
-- **Hráz** – Ve druhé sloce je „a pak je tu den“. V první sloce se hraje G6 místo Em7 na slově „stůl“ a místo Em ve spojení „s ránem“.
+- **Hráz** – Ve druhé sloce je „a pak je tu den“.
 - **Jdem zpátky do lesů** – Ve třetí sloce upraveno na „máváš na mě korunou“ a doplněno „a“ před „jestli“.
 - **Johanka** – Na konci refrénu upraveno na „soudnej den“.
 - **Když je v Praze hic** – Ve druhé sloce je „tam s milou chodíme“.
 - **Když náš táta hrál** – Ve čtvrté sloce upraveno na „měsíc, potom zdá se mi“.
 - **Kozel** – Třetí sloka začíná „Zapískal vlak“.
-- **Orlice** – V první sloce je „na pěvuší hnízda“. V mezihře na slově „kolem“ se hraje A/E místo A.
+- **Orlice** – V první sloce je „na pěvuší hnízda“.
 - **Pletenka** – Ve druhé sloce je „semletých mých myšlenek vál“.
 - **Čerešně** – V první sloce změněno „házali“ na „hádzali“.
 - **Bratříčku, zavírej vrátka** – Na slovech „vojáci“ a „vrátka“ se hraje H7 místo H.
 - **Buráky** – Na prvním „hou“ v refrénu přibyl D.
-- **Húsličky** – Na prvním „poválané“ přibyl E.
 - **Jožin z bažin** – V první sloce se na poslední slabice jména „Jožin“ hraje G7 místo G.
 - **Mlýny** – Na slově „na“ ve spojení „na minuty“ se hraje C místo C7.
 - **Rád chodím na poštu** – Na konci verše s „hazardem“ zůstává D.
-- **Žízeň** – Ve všech čtyřech verších první sloky se hraje Fmaj7 místo F.
 
 ## 2025.5 oproti tištěné 2025.1
 
